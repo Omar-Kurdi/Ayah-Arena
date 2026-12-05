@@ -196,9 +196,10 @@ const en = {
     textHeading: 'the text',
     text: 'Quran text via Quran.com (Tanzil.net Uthmani edition), drawn in the King Fahd Complex mushaf fonts via QUL. Nothing here is generated or paraphrased, and the app offers no tajweed rulings, tafsir or religious advice.',
     dataHeading: 'your data',
-    data: 'One anonymous cookie holds your progress, and another remembers your language. No location, no contacts, no tracking, no ads, and nothing sold or shared. If you turn on listening, your voice is processed on your device and never uploaded.',
+    data: 'One anonymous cookie links this browser to your progress, which is kept on our server with no name, email or account, and another remembers your language. No location, no contacts, no tracking, no ads, and nothing sold or shared. If you turn on listening, your voice is processed on your device and never uploaded.',
     phoneHeading: 'on a shared phone',
     phone: 'The browser tab and home-screen name stay neutral — just “Arena”, with no icon or title that announces what you are practising.',
+    testing: 'Ayah Arena is under testing, part of FurqanLabs. Feedback is welcome at',
   },
 };
 
@@ -359,9 +360,10 @@ const ar: Dictionary = {
     textHeading: 'النص',
     text: 'نص القرآن من Quran.com (نسخة Tanzil.net بالرسم العثماني)، مرسومًا بخطوط مصحف مجمع الملك فهد عبر QUL. لا شيء هنا مولَّد أو معاد صياغته، ولا يقدّم التطبيق أحكام تجويد ولا تفسيرًا ولا فتوى.',
     dataHeading: 'بياناتك',
-    data: 'ملف تعريف مجهول (كوكي) يحفظ تقدّمك، وآخر يتذكّر لغتك. لا موقع، ولا جهات اتصال، ولا تتبّع، ولا إعلانات، ولا يُباع شيء أو يُشارَك. وإن فعّلت الاستماع، يُعالَج صوتك على جهازك ولا يُرفع أبدًا.',
+    data: 'ملف تعريف مجهول (كوكي) يربط هذا المتصفح بتقدّمك المحفوظ على خادمنا، بلا اسم ولا بريد ولا حساب، وآخر يتذكّر لغتك. لا موقع، ولا جهات اتصال، ولا تتبّع، ولا إعلانات، ولا يُباع شيء أو يُشارَك. وإن فعّلت الاستماع، يُعالَج صوتك على جهازك ولا يُرفع أبدًا.',
     phoneHeading: 'على هاتف مشترك',
     phone: 'يبقى اسم التبويب واسم الشاشة الرئيسية محايدَين — «Arena» فقط، بلا أيقونة أو عنوان يُعلن ما تراجعه.',
+    testing: 'ساحة الآيات قيد الاختبار، من فرقان لابز. يسعدنا رأيك على',
   },
 };
 

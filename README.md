@@ -6,6 +6,8 @@ A social Quran recitation-challenge webapp: one ayah appears, you give the next 
 
 ![Ayah Arena](assets/Ayah-Arena.png)
 
+**Try it:** under testing at **[arena.furqanlabs.com](https://arena.furqanlabs.com)**; feedback is appreciated on **hello@furqanlabs.com**. Part of [FurqanLabs](https://furqanlabs.com).
+
 **Phase 1 is built and working end to end** — solo drill mode over the whole Quran, any
 juz or any surah, typed or recited, with scoring, per-round review and a session
 summary. Duels, result cards, circles and spaced-repetition revision are not built yet.
