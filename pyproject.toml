@@ -5,13 +5,16 @@
 # from a pyproject.toml. No Python package is declared here.
 
 [tool.skylos]
-# Skylos already skips anything .gitignore hides and its own default folders,
-# which include node_modules and .next. They are listed anyway so the scan
-# does not depend on either. The rest is committed but is not source: the
-# Quran data files, the mushaf fonts, and the ASR spike's model/audio cache.
+# Skylos skips its own default folders, which include node_modules and .next,
+# and some of what .gitignore hides -- but not reliably all of it: it scanned
+# the e2e build in .next-e2e and reported a hash in its output as a secret.
+# Build output is therefore listed explicitly, so the scan does not depend on
+# either. The rest is committed but is not source: the Quran data files, the
+# mushaf fonts, and the ASR spike's model/audio cache.
 exclude = [
   "node_modules",
   ".next",
+  ".next-e2e",
   "data/**",
   "public/fonts/**",
   "scripts/asr-spike/.cache/**",

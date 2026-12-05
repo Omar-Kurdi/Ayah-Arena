@@ -21,6 +21,7 @@ export default tseslint.config(
     // spike (its own package, with its own node_modules).
     ignores: [
       '.next/**',
+      '.next-e2e/**',
       '.next-verify/**',
       'node_modules/**',
       'data/**',
