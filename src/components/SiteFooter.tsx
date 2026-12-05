@@ -4,9 +4,10 @@ import { LanguageSwitch } from './LanguageSwitch';
 /**
  * The three things every page has to be able to say for itself: where the text
  * came from, what is and is not collected, and why the tab is called "Arena";
- * then that it is under testing, and where to send feedback.
+ * then whose it is, that it is under testing, and where to send feedback.
  */
 const CONTACT = 'hello@furqanlabs.com';
+const LAB = 'https://furqanlabs.com/';
 
 export function SiteFooter({ locale, path }: { locale: Locale; path: string }) {
   const t = dict(locale).footer;
@@ -28,6 +29,14 @@ export function SiteFooter({ locale, path }: { locale: Locale; path: string }) {
         </div>
       </div>
       <p className="mt-6">
+        {t.partOf}{' '}
+        {/* A new tab, so following it does not end a round; noreferrer, so
+            the lab's site is not told which page the reader came from. */}
+        <a href={LAB} target="_blank" rel="noopener noreferrer" className="underline">
+          {t.lab}
+        </a>
+      </p>
+      <p className="mt-2">
         {t.testing}{' '}
         <a href={`mailto:${CONTACT}`} className="underline" dir="ltr">{CONTACT}</a>
       </p>
