@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { surahMeta, verseByKey, loadIndex } from '@/lib/quran';
 import { ROUND_OPTIONS, DEFAULT_ROUNDS } from '@/lib/drill';
@@ -11,6 +12,9 @@ import { SiteFooter } from '@/components/SiteFooter';
 import { LanguageSwitch } from '@/components/LanguageSwitch';
 
 export const dynamic = 'force-dynamic';
+
+/** Search engines may list the front page only; the layout keeps drills and results out. */
+export const metadata: Metadata = { robots: { index: true } };
 
 export default async function Home() {
   const locale = await getLocale();
